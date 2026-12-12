@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Fediscope — browse the fediverse</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='44' fill='%236d5dfc'/><circle cx='50' cy='50' r='16' fill='white'/></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <span>Fediscope</span>
+    </a>
+    <button class="instance-chip" id="instance-chip" hidden title="Switch server"></button>
+    <form class="search" id="search-form" role="search" hidden>
+      <input id="search-input" type="search" placeholder="Search people, #tags…" autocomplete="off" aria-label="Search">
+    </form>
+  </header>
+
+  <nav class="tabs" id="tabs" hidden></nav>
+
+  <main id="main" tabindex="-1"></main>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox-close" aria-label="Close">×</button>
+    <div class="lightbox-body"></div>
+    <p class="lightbox-caption"></p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
